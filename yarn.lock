@@ -3475,9 +3475,9 @@ magic-string@^0.30.5:
     "@jridgewell/sourcemap-codec" "^1.5.0"
 
 mapbox-gl@*, mapbox-gl@^3.5.2:
-  version "3.36.1"
-  resolved "https://registry.yarnpkg.com/mapbox-gl/-/mapbox-gl-3.36.1.tgz#dc1759be0390eff579f523d1fdf07d910eca20c6"
-  integrity sha512-u63tzNky/o/jGaWEVQaq4EcZbHZ2kNwLngRvoPcxygqWibwq2s2D8BiauAg4BIc9kWoo4mdSyuNbYZ1KBuQrHw==
+  version "3.37.0"
+  resolved "https://registry.yarnpkg.com/mapbox-gl/-/mapbox-gl-3.37.0.tgz#a4b9f00389b25d439f103cc7d7450f3724fd45f7"
+  integrity sha512-+OC3aGCImqryLYWetWKZSWKwzXg67C597+WySrq+yIDga4rixHa/M2yGfAvHLSEqRtCL4/sm12QTqTlrUnpSOw==
 
 math-intrinsics@^1.1.0:
   version "1.1.0"
